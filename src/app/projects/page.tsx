@@ -11,13 +11,13 @@ export default function ProjectsPage() {
                         Projects
                     </h1>
                     <p className="text-xl font-light text-black/70 dark:text-gray-300 max-w-3xl mx-auto leading-relaxed">
-                        A collection of my recent work, showcasing full-stack development,
-                        cloud architecture, and innovative solutions.
+                        Product work where I own the roadmap, requirements and analysis,
+                        plus software I have built.
                     </p>
                 </div>
 
                 {/* Projects Grid */}
-                <div className="grid md:grid-cols-2 gap-8">
+                <div className="grid md:grid-cols-2 gap-8 md:[&>*:first-child]:col-span-2">
                     {projects.map((repo, index) => (
                         <div
                             key={repo.url}
@@ -51,8 +51,8 @@ export default function ProjectsPage() {
 
                                 <div className="flex items-center justify-between pt-6 border-t border-black/10 dark:border-white/20">
                                     <div className="flex items-center space-x-4 text-sm text-black/50 dark:text-gray-400">
-                                        {repo.language && (
-                                            <span className="font-light">{repo.language}</span>
+                                        {repo.label && (
+                                            <span className="font-light">{repo.label}</span>
                                         )}
                                     </div>
                                     <a
