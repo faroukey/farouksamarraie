@@ -1,30 +1,30 @@
 "use client";
-import React, { useEffect, useState } from "react";
+import React, { useSyncExternalStore } from "react";
 import { MdLightbulbOutline, MdLightbulb } from 'react-icons/md';
 
+type Theme = 'light' | 'dark';
+
+// The "dark" class on <html> is the source of truth; layout.tsx sets it before first paint.
+function subscribe(onChange: () => void) {
+    const observer = new MutationObserver(onChange);
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+    return () => observer.disconnect();
+}
+
+const getTheme = (): Theme => (document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+const getServerTheme = (): Theme | null => null;
+
+function setTheme(theme: Theme) {
+    document.documentElement.classList.toggle('dark', theme === 'dark');
+    try {
+        window.localStorage.setItem('theme', theme);
+    } catch {
+        // Storage can be blocked; the theme still changes for this page.
+    }
+}
+
 export default function ThemeToggle() {
-    const [theme, setTheme] = useState<'light' | 'dark' | null>(null);
-
-    useEffect(() => {
-        // On mount, check localStorage or <html> class
-        const stored = typeof window !== 'undefined' ? window.localStorage.getItem('theme') : null;
-        if (stored === 'dark' || (!stored && document.documentElement.classList.contains('dark'))) {
-            setTheme('dark');
-        } else {
-            setTheme('light');
-        }
-    }, []);
-
-    useEffect(() => {
-        if (!theme) return;
-        if (theme === 'dark') {
-            document.documentElement.classList.add('dark');
-            window.localStorage.setItem('theme', 'dark');
-        } else {
-            document.documentElement.classList.remove('dark');
-            window.localStorage.setItem('theme', 'light');
-        }
-    }, [theme]);
+    const theme = useSyncExternalStore<Theme | null>(subscribe, getTheme, getServerTheme);
 
     if (!theme) return null;
 

@@ -10,13 +10,15 @@ export default function AnimatedHeader() {
     const [hasAnimated, setHasAnimated] = useState(false);
 
     useEffect(() => {
-        setHovered(false);
-        setHovered(true);
+        const showFrame = requestAnimationFrame(() => setHovered(true));
         const hideTimeout = setTimeout(() => {
             setHovered(false);
             setHasAnimated(true);
         }, (letters.length - 2) * 50 * 2);
-        return () => clearTimeout(hideTimeout);
+        return () => {
+            cancelAnimationFrame(showFrame);
+            clearTimeout(hideTimeout);
+        };
     }, []);
 
     const handleMouseEnter = () => hasAnimated && setHovered(true);
