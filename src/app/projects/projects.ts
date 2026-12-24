@@ -12,7 +12,7 @@ export const projects: Project[] = [
     name: 'rhythmi.ai',
     description: 'Sound design and generative AI. Took the product from idea to 10,000 monthly visitors, owning roadmap, requirements and releases, and raised four-week user retention from 18% to 27% by using funnel analysis to redesign onboarding.',
     url: 'https://rhythmi.ai',
-    label: 'May 2025 - Present',
+    label: 'May 2025 - May 2026',
     topics: ['product roadmap', 'requirements', 'funnel analysis', 'generative ai'],
   },
   {

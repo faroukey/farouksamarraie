@@ -11,7 +11,7 @@ export default function ProjectsPage() {
                         Projects
                     </h1>
                     <p className="text-xl font-light text-black/70 dark:text-gray-300 max-w-3xl mx-auto leading-relaxed">
-                        Product work where I own the roadmap, requirements and analysis,
+                        Product work where I owned the roadmap, requirements and analysis,
                         plus software I have built.
                     </p>
                 </div>
