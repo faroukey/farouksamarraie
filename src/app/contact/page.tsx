@@ -44,7 +44,7 @@ export default function ContactPage() {
                                     <a href="https://github.com/faroukey" target="_blank" rel="noopener noreferrer" className="text-black dark:text-white hover:opacity-70 transition-opacity">
                                         GitHub
                                     </a>
-                                    <a href="https://linkedin.com/in/faroukalsajee" target="_blank" rel="noopener noreferrer" className="text-black dark:text-white hover:opacity-70 transition-opacity">
+                                    <a href="https://www.linkedin.com/in/farouksamarraie/" target="_blank" rel="noopener noreferrer" className="text-black dark:text-white hover:opacity-70 transition-opacity">
                                         LinkedIn
                                     </a>
                                 </div>
