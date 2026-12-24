@@ -40,9 +40,6 @@ export default function Home() {
 
           <div className="animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
-              <Link href="/resume" className="btn hover-lift">
-                View Resume
-              </Link>
               <Link href="/projects" className="btn btn-primary hover-lift">
                 View Projects
               </Link>

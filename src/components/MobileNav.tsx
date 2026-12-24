@@ -24,7 +24,6 @@ export default function MobileNav() {
             >
                 <Link href="/" className="hover:opacity-70 transition-opacity" onClick={() => setOpen(false)}>Home</Link>
                 <Link href="/projects" className="hover:opacity-70 transition-opacity" onClick={() => setOpen(false)}>Projects</Link>
-                <Link href="/resume" className="hover:opacity-70 transition-opacity" onClick={() => setOpen(false)}>Resume</Link>
                 <a href="https://blog.farouksamarraie.com" className="hover:opacity-70 transition-opacity">Blog</a>
                 <Link href="/contact" className="hover:opacity-70 transition-opacity" onClick={() => setOpen(false)}>Contact</Link>
             </div>

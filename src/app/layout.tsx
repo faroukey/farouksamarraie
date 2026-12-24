@@ -81,7 +81,6 @@ export default function RootLayout({
               <div className="hidden md:flex space-x-12 text-lg tracking-wide">
                 <Link href="/" className="hover:opacity-70 transition-opacity">Home</Link>
                 <Link href="/projects" className="hover:opacity-70 transition-opacity">Projects</Link>
-                <Link href="/resume" className="hover:opacity-70 transition-opacity">Resume</Link>
                 <a href="https://blog.farouksamarraie.com" className="hover:opacity-70 transition-opacity">Blog</a>
                 <Link href="/contact" className="hover:opacity-70 transition-opacity">Contact</Link>
               </div>
