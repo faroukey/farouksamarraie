@@ -4,10 +4,11 @@ export const summary =
 
 export const jobs = [
   {
-    title: 'Data Analyst',
+    title: 'Data Analyst / AI Safety Training',
     employer: 'TELUS Digital AI Data Solutions',
     detail: 'Jan 2025 - May 2026 | Contract, Remote',
     bullets: [
+      'Evaluated AI model outputs for quality, accuracy and safety on a remote contract team.',
       'Cut weekly reporting time by 60% by consolidating five spreadsheets into one Power BI dashboard.',
       'Raised rating consistency from 82% to 94% by rewriting AI guidelines with quality and operations teams.',
       'Traced 40% of rating errors to three root causes by analyzing 150,000 records in SQL and Python.',
