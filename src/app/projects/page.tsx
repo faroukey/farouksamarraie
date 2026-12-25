@@ -75,7 +75,7 @@ export default function ProjectsPage() {
                         Interested in seeing more of my work or collaborating on a project?
                     </p>
                     <a
-                        href="https://github.com/faroukey"
+                        href="https://github.com/farouksamarraie"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn btn-primary hover-lift"

@@ -41,7 +41,7 @@ export default function ContactPage() {
                                 </div>
                                 <p className="font-light text-black/70 dark:text-gray-300">Social</p>
                                 <div className="flex space-x-4 mt-2">
-                                    <a href="https://github.com/faroukey" target="_blank" rel="noopener noreferrer" className="text-black dark:text-white hover:opacity-70 transition-opacity">
+                                    <a href="https://github.com/farouksamarraie" target="_blank" rel="noopener noreferrer" className="text-black dark:text-white hover:opacity-70 transition-opacity">
                                         GitHub
                                     </a>
                                     <a href="https://www.linkedin.com/in/farouksamarraie/" target="_blank" rel="noopener noreferrer" className="text-black dark:text-white hover:opacity-70 transition-opacity">
