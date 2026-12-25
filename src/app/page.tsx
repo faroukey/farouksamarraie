@@ -115,7 +115,7 @@ export default function Home() {
               Looking for an analyst who can work with both the business and the technical team?
               I&apos;d love to hear from you.
             </p>
-            <a href="mailto:faroukalsajee@gmail.com" className="btn btn-primary hover-lift">
+            <a href="mailto:farouk.a.samarraie@gmail.com" className="btn btn-primary hover-lift">
               Get In Touch
             </a>
           </div>

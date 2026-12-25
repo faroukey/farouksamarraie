@@ -28,8 +28,8 @@ export default function ContactPage() {
                                     </svg>
                                 </div>
                                 <p className="font-light text-black/70 dark:text-gray-300">Email</p>
-                                <a href="mailto:faroukalsajee@gmail.com" className="text-black dark:text-white hover:opacity-70 transition-opacity">
-                                    faroukalsajee@gmail.com
+                                <a href="mailto:farouk.a.samarraie@gmail.com" className="text-black dark:text-white hover:opacity-70 transition-opacity">
+                                    farouk.a.samarraie@gmail.com
                                 </a>
                             </div>
 
