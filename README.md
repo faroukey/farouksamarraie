@@ -1,7 +1,9 @@
 ### Hi, I'm Farouk.
 
-I'm a technical business analyst in Vancouver with 6+ years across business analysis, software and data. I gather requirements, map processes and use SQL, Power BI and Python to support business decisions.
+I build software, work with data and train AI models. Over 6+ years in Vancouver and remotely, I've taken work from the first conversation about a problem through to code, testing and launch.
 
-I also worked on [rhythmi.ai](https://rhythmi.ai), a sound design and generative AI product, where I built and trained a generative native Arabic sound model on open-source ACE-Step.
+My most recent project is [rhythmi.ai](https://rhythmi.ai), a studio for native Arabic sound, where I built and trained a generative native Arabic sound model on open-source ACE-Step.
+
+I've also worked on AI safety and quality at TELUS Digital, built test automation that cut three days of regression testing to four hours, and helped newcomers start businesses in Vancouver.
 
 [Website](https://farouksamarraie.com) · [Blog](https://blog.farouksamarraie.com) · [LinkedIn](https://www.linkedin.com/in/farouksamarraie/)
